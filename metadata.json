@@ -1,0 +1,6 @@
+{
+  "name": "Maya AI",
+  "description": "Hands-free AI voice and text assistant with offline command processing, encrypted local storage, customizable themes, and smart home device control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

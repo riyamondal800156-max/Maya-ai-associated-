@@ -1,0 +1,73 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Palette 1: Obsidian Aurora (Default signature)
+val AuroraCyan = Color(0xFF22D3EE)
+val AuroraCyanDark = Color(0xFF0891B2)
+val AuroraIndigo = Color(0xFF818CF8)
+val AuroraIndigoDark = Color(0xFF4F46E5)
+val AuroraMint = Color(0xFF34D399)
+val AuroraBgDark = Color(0xFF090E19)
+val AuroraSurfaceDark = Color(0xFF101726)
+val AuroraSurfaceHighDark = Color(0xFF172136)
+val AuroraOutlineDark = Color(0xFF26344F)
+val AuroraTextDark = Color(0xFFEBF2FA)
+val AuroraMutedDark = Color(0xFF8FA3BF)
+
+val AuroraBgLight = Color(0xFFF3F7FB)
+val AuroraSurfaceLight = Color(0xFFFFFFFF)
+val AuroraSurfaceHighLight = Color(0xFFE6EEF7)
+val AuroraOutlineLight = Color(0xFFCBD8E6)
+val AuroraTextLight = Color(0xFF0D1B2A)
+val AuroraMutedLight = Color(0xFF51657D)
+
+// Palette 2: Emerald Pulse
+val EmeraldPrimary = Color(0xFF34D399)
+val EmeraldPrimaryDark = Color(0xFF059669)
+val EmeraldSecondary = Color(0xFF2DD4BF)
+val EmeraldSecondaryDark = Color(0xFF0D9488)
+val EmeraldBgDark = Color(0xFF071210)
+val EmeraldSurfaceDark = Color(0xFF0F1F1C)
+val EmeraldSurfaceHighDark = Color(0xFF162D28)
+val EmeraldOutlineDark = Color(0xFF23453E)
+val EmeraldBgLight = Color(0xFFF2FAF7)
+val EmeraldSurfaceLight = Color(0xFFFFFFFF)
+val EmeraldSurfaceHighLight = Color(0xFFE1F3EC)
+val EmeraldOutlineLight = Color(0xFFBBDCD0)
+
+// Palette 3: Warm Amber
+val AmberPrimary = Color(0xFFF59E0B)
+val AmberPrimaryDark = Color(0xFFB45309)
+val AmberSecondary = Color(0xFFFB923C)
+val AmberSecondaryDark = Color(0xFFC2410C)
+val AmberBgDark = Color(0xFF140F0B)
+val AmberSurfaceDark = Color(0xFF1F1812)
+val AmberSurfaceHighDark = Color(0xFF2B2119)
+val AmberOutlineDark = Color(0xFF453528)
+val AmberBgLight = Color(0xFFFCF7F2)
+val AmberSurfaceLight = Color(0xFFFFFFFF)
+val AmberSurfaceHighLight = Color(0xFFF4EAE0)
+val AmberOutlineLight = Color(0xFFE0CFC0)
+
+// Palette 4: Ultraviolet Slate
+val VioletPrimary = Color(0xFFA78BFA)
+val VioletPrimaryDark = Color(0xFF6D28D9)
+val VioletSecondary = Color(0xFF38BDF8)
+val VioletSecondaryDark = Color(0xFF0284C7)
+val VioletBgDark = Color(0xFF0E0C1A)
+val VioletSurfaceDark = Color(0xFF161327)
+val VioletSurfaceHighDark = Color(0xFF221D3B)
+val VioletOutlineDark = Color(0xFF342C59)
+val VioletBgLight = Color(0xFFF6F4FD)
+val VioletSurfaceLight = Color(0xFFFFFFFF)
+val VioletSurfaceHighLight = Color(0xFFECE8FA)
+val VioletOutlineLight = Color(0xFFD2CAF0)
+
+// Semantic feedback colors
+val StatusSuccess = Color(0xFF34D399)
+val StatusSuccessLight = Color(0xFF047857)
+val StatusWarning = Color(0xFFFBBF24)
+val StatusWarningLight = Color(0xFFB45309)
+val StatusDanger = Color(0xFFF87171)
+val StatusDangerLight = Color(0xFFDC2626)
